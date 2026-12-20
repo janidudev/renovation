@@ -20,7 +20,7 @@ export default function Page() {
         title="The people who build your home."
         text="Owner-led design and construction across inner, northern and north-eastern Melbourne since 2006."
       />
-      <People />
+      <People showLeadership={false} />
       <section className="wrap section-space">
         <div className="photo panoramic photo-team-group">
           <Picture

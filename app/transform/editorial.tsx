@@ -318,28 +318,72 @@ export function ProcessDetailed() {
   );
 }
 
-export function People() {
+function TeamCardGrid({
+  members,
+}: {
+  members: readonly (typeof teamMembers)[number][];
+}) {
+  return (
+    <div className="team-grid" data-reveal-group>
+      {members.map((member) => (
+        <article className="team-card" key={member.name}>
+          <div className="photo photo-portrait">
+            <Picture
+              file={member.photo}
+              alt={member.name + " — " + member.role + " at Transform Homes"}
+              sizes="(max-width:720px) 46vw, 22vw"
+            />
+          </div>
+          <h3>{member.name}</h3>
+          <small>{member.role}</small>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export function People({
+  showLeadership = true,
+}: {
+  showLeadership?: boolean;
+}) {
   return (
     <section className="people">
-      <div className="wrap section-space spread">
-        <div data-reveal>
-          <small>The people behind the build</small>
-          <h2>Meet Clive & Greg.</h2>
-          <p>
-            Transform Homes has been building in Melbourne since 2006. Founders
-            Clive and Greg stay involved from the first conversation, working
-            with a dedicated project manager and the trades on site.
-          </p>
-          <a className="under" href="/about">
-            Meet the wider team ↗
-          </a>
+      <div className="wrap section-space">
+        <div className="spread">
+          <div data-reveal>
+            <small>The people behind the build</small>
+            <h2>Meet Clive & Greg.</h2>
+            <p>
+              Transform Homes has been building in Melbourne since 2006. Founders
+              Clive and Greg stay involved from the first conversation, working
+              with our studio coordinator and dedicated site supervisors.
+            </p>
+            <a className="under" href="/about#team">
+              View team ↗
+            </a>
+          </div>
+          <div className="photo photo-portrait">
+            <Picture
+              file="about-and-impact/impact-header.webp"
+              alt="Clive and Greg together outside a Melbourne building site"
+            />
+          </div>
         </div>
-        <div className="photo photo-portrait">
-          <Picture
-            file="about-and-impact/impact-header.webp"
-            alt="Clive and Greg together outside a Melbourne building site"
-          />
-        </div>
+        {showLeadership && (
+          <div className="people-leadership">
+            <div className="people-leadership-head" data-reveal>
+              <div>
+                <small>Leadership & coordination</small>
+                <h3>The people leading your build.</h3>
+              </div>
+              <a className="people-team-cta" href="/about#team">
+                View all {teamMembers.length} team members ↗
+              </a>
+            </div>
+            <TeamCardGrid members={teamMembers.slice(0, 4)} />
+          </div>
+        )}
       </div>
     </section>
   );
@@ -347,33 +391,19 @@ export function People() {
 
 export function TeamSection() {
   return (
-    <section className="wrap section-space lined">
+    <section className="wrap section-space lined" id="team">
       <SectionTitle
         label="On site & in studio"
         title="The Transform Homes team."
       />
-      <div className="team-grid" data-reveal-group>
-        {teamMembers.map((member) => (
-          <article className="team-card" key={member.name}>
-            <div className="photo photo-portrait">
-              <Picture
-                file={member.photo}
-                alt={member.name + " — " + member.role + " at Transform Homes"}
-                sizes="(max-width:720px) 46vw, 22vw"
-              />
-            </div>
-            <h3>{member.name}</h3>
-            <small>{member.role}</small>
-          </article>
-        ))}
-      </div>
+      <TeamCardGrid members={teamMembers} />
     </section>
   );
 }
 
-export function AccreditationsSection() {
+export function AccreditationsSection({ lined = true }: { lined?: boolean }) {
   return (
-    <section className="wrap section-space lined">
+    <section className={"wrap section-space" + (lined ? " lined" : "")}>
       <SectionTitle
         label="Accreditations & memberships"
         title="Built to industry standards."

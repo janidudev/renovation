@@ -39,49 +39,6 @@ function GoogleGIcon({ size = 20 }: { size?: number }) {
   );
 }
 
-function RatingStars() {
-  // Verified directory rating ~4.4 / 5: 4 full gold stars + 1 40%-filled star
-  return (
-    <span className="g-stars" aria-label="4.4 out of 5 stars on Google">
-      {[0, 1, 2, 3].map((i) => (
-        <svg
-          key={i}
-          width="15"
-          height="15"
-          viewBox="0 0 20 20"
-          aria-hidden="true"
-          className="g-star"
-          style={{ animationDelay: i * 90 + "ms" }}
-        >
-          <path
-            fill="#FBBC05"
-            d="M10 1.4l2.58 5.23 5.77.84-4.17 4.07.98 5.75L10 14.57l-5.16 2.72.98-5.75L1.65 7.47l5.77-.84L10 1.4z"
-          />
-        </svg>
-      ))}
-      <svg
-        width="15"
-        height="15"
-        viewBox="0 0 20 20"
-        aria-hidden="true"
-        className="g-star"
-        style={{ animationDelay: "360ms" }}
-      >
-        <defs>
-          <linearGradient id="g-star-40">
-            <stop offset="45%" stopColor="#FBBC05" />
-            <stop offset="45%" stopColor="#DAD6CC" />
-          </linearGradient>
-        </defs>
-        <path
-          fill="url(#g-star-40)"
-          d="M10 1.4l2.58 5.23 5.77.84-4.17 4.07.98 5.75L10 14.57l-5.16 2.72.98-5.75L1.65 7.47l5.77-.84L10 1.4z"
-        />
-      </svg>
-    </span>
-  );
-}
-
 function ReviewCard({
   item,
   root,
@@ -156,104 +113,47 @@ export function GoogleReviewsSection({
   items: readonly ReviewItem[];
   root: string;
 }) {
-  const [viewAll, setViewAll] = useState(false);
-  const [paused, setPaused] = useState(false);
   const [expandedName, setExpandedName] = useState<string | null>(null);
 
-  const isMarqueePaused = paused || expandedName !== null;
+  const isMarqueePaused = expandedName !== null;
 
   return (
     <div className="g-reviews-wrap">
-      <div className="g-summary-bar" data-reveal>
-        <div className="g-summary-brand">
-          <div className="g-pill-icon">
-            <GoogleGIcon size={24} />
+      <div
+        className={
+          "g-marquee-viewport" + (isMarqueePaused ? " is-paused" : "")
+        }
+      >
+        <div className="g-marquee-track">
+          <div className="g-marquee-group">
+            {items.map((item) => (
+              <ReviewCard
+                key={item.name}
+                item={item}
+                root={root}
+                expanded={expandedName === item.name}
+                onToggle={() =>
+                  setExpandedName((cur) =>
+                    cur === item.name ? null : item.name
+                  )
+                }
+              />
+            ))}
           </div>
-          <div>
-            <div className="g-summary-title">
-              <strong>4.4</strong>
-              <RatingStars />
-              <span className="g-summary-tag">Google rating</span>
-            </div>
-            <p className="g-summary-sub">
-              {items.length} verified Melbourne homeowner testimonials
-            </p>
+          <div className="g-marquee-group" aria-hidden="true">
+            {items.map((item) => (
+              <ReviewCard
+                key={"dup-" + item.name}
+                item={item}
+                root={root}
+                expanded={false}
+                onToggle={() => {}}
+                duplicate
+              />
+            ))}
           </div>
-        </div>
-
-        <div className="g-controls">
-          {!viewAll && (
-            <button
-              type="button"
-              className="g-ctrl-btn"
-              onClick={() => setPaused((p) => !p)}
-              aria-pressed={paused}
-            >
-              {paused ? "Resume glide" : "Pause glide"}
-            </button>
-          )}
-          <button
-            type="button"
-            className={"g-ctrl-btn" + (viewAll ? " is-active" : "")}
-            onClick={() => setViewAll((v) => !v)}
-            aria-pressed={viewAll}
-          >
-            {viewAll ? "Animated strip" : `View all ${items.length} reviews`}
-          </button>
         </div>
       </div>
-
-      {viewAll ? (
-        <div className="g-reviews-grid" data-reveal-group>
-          {items.map((item) => (
-            <ReviewCard
-              key={item.name}
-              item={item}
-              root={root}
-              expanded={expandedName === item.name}
-              onToggle={() =>
-                setExpandedName((cur) => (cur === item.name ? null : item.name))
-              }
-            />
-          ))}
-        </div>
-      ) : (
-        <div
-          className={
-            "g-marquee-viewport" + (isMarqueePaused ? " is-paused" : "")
-          }
-        >
-          <div className="g-marquee-track">
-            <div className="g-marquee-group">
-              {items.map((item) => (
-                <ReviewCard
-                  key={item.name}
-                  item={item}
-                  root={root}
-                  expanded={expandedName === item.name}
-                  onToggle={() =>
-                    setExpandedName((cur) =>
-                      cur === item.name ? null : item.name
-                    )
-                  }
-                />
-              ))}
-            </div>
-            <div className="g-marquee-group" aria-hidden="true">
-              {items.map((item) => (
-                <ReviewCard
-                  key={"dup-" + item.name}
-                  item={item}
-                  root={root}
-                  expanded={false}
-                  onToggle={() => {}}
-                  duplicate
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

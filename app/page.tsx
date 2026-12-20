@@ -7,6 +7,7 @@ import {
   Interiors,
   Process,
   People,
+  AccreditationsSection,
   Testimonial,
   Journal,
   FAQ,
@@ -24,6 +25,7 @@ export default function Home() {
       <Interiors />
       <Process />
       <People />
+      <AccreditationsSection lined={false} />
       <Testimonial />
       <Journal />
       <FAQ />
