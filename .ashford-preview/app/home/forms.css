@@ -1,0 +1,311 @@
+/* Planning and quote */
+.costs,
+.quote {
+  background: var(--stone);
+}
+.costs {
+  background: #322e26;
+  color: var(--ivory);
+}
+.costs .copy > p:not(.kicker) {
+  color: var(--stone);
+}
+.costs .fields {
+  gap: 32px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+label,
+.wizard legend {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.45;
+  display: block;
+}
+select,
+input:not([type="range"], [type="file"], [type="radio"], [type="checkbox"]),
+textarea {
+  display: block;
+  width: 100%;
+  margin: 8px 0 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+  border: 1px solid #25282080;
+  border-radius: 1px;
+  background: transparent;
+  color: var(--ink);
+  padding: 13px 14px;
+}
+select {
+  appearance: none;
+  background: url("data:image/svg+xml,%3Csvg width='16' height='10' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%23252820' stroke-width='1.3'/%3E%3C/svg%3E")
+    no-repeat right 15px center;
+  padding-right: 38px;
+  text-overflow: ellipsis;
+}
+.costs select {
+  background-color: var(--ivory);
+  font-size: 15px;
+}
+.estimate {
+  margin-top: 36px;
+}
+.estimate strong {
+  display: block;
+  font: 500 clamp(36px, 3.1vw, 64px)/1.2 var(--serif);
+  letter-spacing: -0.035em;
+  font-variant-numeric: lining-nums;
+}
+.estimate span {
+  color: #d8ccbc;
+  display: block;
+  margin-bottom: 8px;
+}
+.fine {
+  font-size: 14px;
+  color: var(--muted);
+}
+#costs .fine {
+  margin-top: 12px;
+}
+#areas form {
+  margin-top: 28px;
+}
+#areas form .flex {
+  margin-top: 10px;
+}
+#areas #location {
+  min-width: 0;
+  margin: 0;
+  border-right-width: 0;
+}
+#areas form [role="status"] {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.regions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 30px;
+  font-size: 0.94em;
+}
+.regions li {
+  border-top: 1px solid var(--rule);
+  padding-block: 15px;
+}
+.quote .split {
+  align-items: start;
+}
+.quote .copy {
+  padding-top: 32px;
+}
+.wizard {
+  background: var(--ivory);
+  padding: clamp(32px, 4vw, 68px);
+  overflow-wrap: anywhere;
+}
+.wizard :focus-visible {
+  outline-color: var(--walnut);
+}
+.wizard h3 {
+  outline: none;
+  font-size: clamp(33px, 2.78vw, 48px);
+  margin: 30px 0;
+}
+.step {
+  color: var(--walnut);
+}
+.track {
+  height: 2px;
+  background: var(--sand);
+  margin-top: 16px;
+}
+.track i {
+  height: 100%;
+  background: var(--olive);
+  display: block;
+  transition: width 0.3s;
+}
+.wizard form > label + label,
+.wizard form > .fields,
+.wizard form > .review + label,
+.consent {
+  margin-top: 22px;
+}
+.room {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 0;
+  cursor: pointer;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 420;
+  font-size: 16px;
+}
+.room:first-child {
+  border-top: 1px solid var(--rule);
+}
+.room:has(:checked) {
+  font-weight: 600;
+}
+.room input,
+.consent input {
+  accent-color: var(--olive);
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  cursor: pointer;
+}
+.wizard-actions,
+.wizard p + .action {
+  margin-top: 32px;
+}
+.attached,
+.review {
+  margin-top: 33px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+}
+.attached p,
+.review p {
+  margin: 8px 0;
+}
+.review {
+  padding: 18px;
+  background: var(--stone);
+  white-space: pre-wrap;
+}
+.upload,
+.camera {
+  cursor: pointer;
+  position: relative;
+}
+.upload {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px dashed var(--walnut);
+  min-height: 106px;
+}
+.upload input,
+.camera input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+.upload:focus-within,
+.camera:focus-within {
+  outline: 2px solid var(--walnut);
+}
+label.camera {
+  display: none;
+}
+@media (pointer: coarse) {
+  label.camera {
+    display: inline-flex;
+  }
+}
+.file {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 12px;
+  font-size: 14px;
+}
+.file img {
+  height: 56px;
+  width: 56px;
+  object-fit: cover;
+}
+.file button {
+  margin-left: auto;
+  padding: 10px;
+}
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-weight: 420;
+}
+.error {
+  color: #862904;
+  margin-top: 18px;
+  font-size: 14px;
+}
+@media (max-width: 1100px) {
+  .costs .fields {
+    gap: 22px 14px;
+  }
+  .costs select {
+    padding-left: 10px;
+  }
+  .wizard .fields {
+    grid-template-columns: 100%;
+  }
+}
+@media (max-width: 900px) {
+  .quote .copy {
+    padding: 0;
+  }
+  .costs .copy {
+    display: contents;
+  }
+  .costs .split {
+    gap: 0;
+  }
+  .costs .fields {
+    grid-row: 4;
+    margin-top: 28px;
+  }
+  .costs .action {
+    justify-self: start;
+  }
+}
+@media (max-width: 580px) {
+  .costs .fields {
+    gap: 18px 12px;
+  }
+  .costs label {
+    font-size: 12px;
+  }
+  .costs select {
+    font-size: 14px;
+    background-position: right 9px center;
+    background-size: 12px;
+    padding-right: 24px;
+  }
+  #areas .action {
+    padding-inline: 16px;
+    gap: 8px;
+  }
+  #areas #location {
+    font-size: 15px;
+  }
+  .regions {
+    column-gap: 18px;
+    font-size: 13px;
+  }
+  .wizard {
+    padding: 26px 20px;
+  }
+  .wizard .action {
+    min-height: 47px;
+    gap: 14px;
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 365px) {
+  .costs .fields {
+    grid-template-columns: 100%;
+  }
+}

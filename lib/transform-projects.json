@@ -1,0 +1,350 @@
+[
+  {
+    "slug": "blackburn-1",
+    "name": "Blackburn Federation Style New Build",
+    "location": "Blackburn",
+    "category": "New Home Build",
+    "cover": "projects/blackburn-1/01-kitchen-with-a-white-island.webp",
+    "photos": [
+      "projects/blackburn-1/01-kitchen-with-a-white-island.webp",
+      "projects/blackburn-1/02-hallway-with-spotted-gum-floors.webp",
+      "projects/blackburn-1/03-butler-s-pantry-with-white-cabinetry.webp",
+      "projects/blackburn-1/04-kitchen-island-with-a-white.webp",
+      "projects/blackburn-1/05-two-storey-federation-style-home.webp"
+    ],
+    "story": "Federation proportions and weatherboards give this four-level new home a familiar street presence."
+  },
+  {
+    "slug": "brunswick-1",
+    "name": "Brunswick Heritage Home Extension and Renovation",
+    "location": "Brunswick",
+    "category": "Renovation & extension",
+    "cover": "projects/brunswick-1/01-kitchen-and-dining-area.webp",
+    "photos": [
+      "projects/brunswick-1/01-kitchen-and-dining-area.webp",
+      "projects/brunswick-1/02-steel-framed-glass-balustrade.webp",
+      "projects/brunswick-1/03-open-timber-staircase.webp",
+      "projects/brunswick-1/04-navy-cabinetry-with-a-blue.webp",
+      "projects/brunswick-1/05-shower-with-a-brushed-brass.webp",
+      "projects/brunswick-1/06-concrete-bathtub-with-a-green.webp",
+      "projects/brunswick-1/07-double-copper-sink-set.webp",
+      "projects/brunswick-1/08-stair-void-with-steel-framed-glazing.webp",
+      "projects/brunswick-1/09-library-wall-with-timber-shelving.webp",
+      "projects/brunswick-1/10-black-oval-basin.webp",
+      "projects/brunswick-1/11-long-timber-dining-table.webp",
+      "projects/brunswick-1/12-arched-wall-niche-with-timber.webp",
+      "projects/brunswick-1/13-rear-extension-clad-in-vertical.webp"
+    ],
+    "story": "A heritage house gains a contemporary addition, with timber, brick and fitted joinery threading together old and new."
+  },
+  {
+    "slug": "clifton-hill-1",
+    "name": "Clifton Hill Heritage Home Boundary to Boundary Extension",
+    "location": "Clifton Hill",
+    "category": "Renovation & extension",
+    "cover": "projects/clifton-hill-1/hero.webp",
+    "photos": [
+      "projects/clifton-hill-1/01-rear-heritage-extension-with-corten.webp",
+      "projects/clifton-hill-1/03-galley-kitchen-with-timber-cabinetry.webp",
+      "projects/clifton-hill-1/04-courtyard-with-outdoor-seating.webp",
+      "projects/clifton-hill-1/05-dining-area-with-a-round.webp",
+      "projects/clifton-hill-1/06-home-office-with-a-built.webp",
+      "projects/clifton-hill-1/07-master-bedroom-under-a-raked.webp",
+      "projects/clifton-hill-1/08-balcony-with-a-corten-steel.webp",
+      "projects/clifton-hill-1/09-ensuite-with-white-subway-tiles.webp",
+      "projects/clifton-hill-1/12-exposed-original-brickwork-and-timber.webp"
+    ],
+    "story": "A boundary-to-boundary extension brings light and long views into a narrow heritage home."
+  },
+  {
+    "slug": "coburg-1",
+    "name": "Coburg North Single Storey Extension and Renovation",
+    "location": "Coburg",
+    "category": "Renovation & extension",
+    "cover": "projects/coburg-1/hero.webp",
+    "photos": [
+      "projects/coburg-1/01-side-of-the-extension.webp",
+      "projects/coburg-1/02-original-double-doors-with-leadlight.webp",
+      "projects/coburg-1/03-built-in-study-nook-with-timber.webp",
+      "projects/coburg-1/04-bathroom-with-a-freestanding-bath.webp",
+      "projects/coburg-1/05-backlit-arched-mirrors-above.webp",
+      "projects/coburg-1/07-kitchen-with-a-marble-look-splashback.webp",
+      "projects/coburg-1/08-kitchen-island-with-a-marble-look.webp",
+      "projects/coburg-1/09-corner-desk-with-a-timber.webp",
+      "projects/coburg-1/10-laundry-sink-with-a-timber.webp",
+      "projects/coburg-1/11-backlit-mirror-above-a-round.webp",
+      "projects/coburg-1/12-frameless-glass-shower.webp",
+      "projects/coburg-1/13-bedroom-with-floor-to-ceiling-white-built.webp",
+      "projects/coburg-1/14-orange-cog-shaped-pendant-light.webp"
+    ],
+    "story": "A single-storey addition gathers the kitchen and family spaces around a generous island."
+  },
+  {
+    "slug": "coburg-2",
+    "name": "Coburg Renovation and Modern Colorbond Second Storey Extension",
+    "location": "Coburg North",
+    "category": "Renovation & extension",
+    "cover": "projects/coburg-2/hero.webp",
+    "photos": [
+      "projects/coburg-2/01-study-with-built-in-white-desk.webp",
+      "projects/coburg-2/02-weatherboard-house-with-a-colorbond.webp",
+      "projects/coburg-2/03-bedroom-with-timber-floors.webp",
+      "projects/coburg-2/04-upstairs-landing-with-built-in-storage.webp",
+      "projects/coburg-2/05-ensuite-with-a-timber-vanity.webp",
+      "projects/coburg-2/06-shower-with-white-tiles.webp",
+      "projects/coburg-2/07-hallway-with-a-timber-coat.webp",
+      "projects/coburg-2/08-timber-staircase-with-a-white.webp",
+      "projects/coburg-2/09-laundry-with-white-cabinetry.webp",
+      "projects/coburg-2/10-living-room-with-a-timber.webp"
+    ],
+    "story": "A second storey adds room for family life behind low-maintenance cladding."
+  },
+  {
+    "slug": "collingwood-1",
+    "name": "Collingwood Open Plan Living Renovation",
+    "location": "Collingwood",
+    "category": "Renovation & extension",
+    "cover": "projects/collingwood-1/hero.webp",
+    "photos": [
+      "projects/collingwood-1/01-kitchen-with-white-cabinetry.webp",
+      "projects/collingwood-1/02-corrugated-rainwater-tank-beside-original.webp",
+      "projects/collingwood-1/03-open-plan-living-area.webp",
+      "projects/collingwood-1/04-weatherboard-and-red-brick-exterior.webp",
+      "projects/collingwood-1/05-bathroom-with-a-white-vessel.webp",
+      "projects/collingwood-1/06-kitchen-sink-with-a-pull-down.webp"
+    ],
+    "story": "An open living space sits beneath a retained chimney, connecting the original fabric to the new interior."
+  },
+  {
+    "slug": "diamond-creek-1",
+    "name": "Diamond Creek Modern New Home Build",
+    "location": "Diamond Creek",
+    "category": "New Home Build",
+    "cover": "projects/diamond-creek-1/hero.webp",
+    "photos": [
+      "projects/diamond-creek-1/01-kitchen-with-a-white-island.webp",
+      "projects/diamond-creek-1/02-living-area-under-a-vaulted.webp",
+      "projects/diamond-creek-1/03-fluted-white-basin.webp",
+      "projects/diamond-creek-1/04-black-staircase-with-glass-balustrade.webp",
+      "projects/diamond-creek-1/05-laundry-with-white-cabinetry.webp",
+      "projects/diamond-creek-1/06-bathroom-with-a-freestanding-bath.webp",
+      "projects/diamond-creek-1/07-exposed-aggregate-driveway-leading.webp"
+    ],
+    "story": "A garage tucked into the slope leaves the upper levels for living spaces and views."
+  },
+  {
+    "slug": "doreen-1",
+    "name": "Doreen Green Wedge Residence",
+    "location": "Doreen",
+    "category": "Renovation & extension",
+    "cover": "projects/doreen-1/hero.webp",
+    "photos": [
+      "projects/doreen-1/01-open-plan-kitchen.webp",
+      "projects/doreen-1/02-kitchen-with-white-cabinetry.webp",
+      "projects/doreen-1/03-ensuite-with-a-freestanding-bath.webp",
+      "projects/doreen-1/04-bathroom-with-a-timber-vanity.webp",
+      "projects/doreen-1/05-laundry-with-black-cabinetry.webp",
+      "projects/doreen-1/06-black-joinery-with-a-glossy.webp",
+      "projects/doreen-1/07-walk-in-robe-with-black-shelving.webp",
+      "projects/doreen-1/08-study-with-a-built-in-timber.webp"
+    ],
+    "story": "A renovation on the northern fringe of Melbourne makes room for family life within the Green Wedge."
+  },
+  {
+    "slug": "eltham-1",
+    "name": "Eltham North Renovation and Extension",
+    "location": "Eltham North",
+    "category": "Renovation & extension",
+    "cover": "projects/eltham-1/hero.webp",
+    "photos": [
+      "projects/eltham-1/01-covered-outdoor-area.webp",
+      "projects/eltham-1/02-round-stepping-stones-set.webp",
+      "projects/eltham-1/03-living-room-with-built-in-shelving.webp",
+      "projects/eltham-1/04-kitchen-with-sage-green-cabinetry.webp",
+      "projects/eltham-1/05-kitchen-with-a-timber-benchtop.webp",
+      "projects/eltham-1/06-bathroom-with-green-tiles.webp",
+      "projects/eltham-1/07-shower-with-dark-tiles.webp",
+      "projects/eltham-1/08-living-room-with-built-in-green.webp",
+      "projects/eltham-1/09-built-in-green-shelving.webp",
+      "projects/eltham-1/10-rainwater-tank-wrapped-around.webp"
+    ],
+    "story": "Tomato-red joinery meets soft green cabinetry, with timber and tiles giving each room its own character."
+  },
+  {
+    "slug": "ivanhoe-1",
+    "name": "Ivanhoe Indoor/Outdoor Lifestyle",
+    "location": "Ivanhoe",
+    "category": "Renovation & extension",
+    "cover": "projects/ivanhoe-1/hero.webp",
+    "photos": [
+      "projects/ivanhoe-1/01-timber-deck-along-the-side.webp",
+      "projects/ivanhoe-1/02-front-garden-and-rendered-gate.webp",
+      "projects/ivanhoe-1/03-black-outdoor-wall-light.webp",
+      "projects/ivanhoe-1/04-green-handmade-tile-splashback-above.webp",
+      "projects/ivanhoe-1/05-kitchen-with-timber-joinery.webp",
+      "projects/ivanhoe-1/06-kitchen-island-with-a-white.webp",
+      "projects/ivanhoe-1/07-timber-lined-ceiling-with-perforated-acoustic.webp",
+      "projects/ivanhoe-1/08-large-window-framing-the-timber.webp",
+      "projects/ivanhoe-1/09-raked-timber-ceiling-above-timber-framed.webp",
+      "projects/ivanhoe-1/10-living-area-opened.webp",
+      "projects/ivanhoe-1/11-lit-side-deck.webp",
+      "projects/ivanhoe-1/12-rendered-garden-wall-with-downlights.webp",
+      "projects/ivanhoe-1/13-exterior-at-dusk-with-vertical.webp",
+      "projects/ivanhoe-1/14-covered-deck-at-night-looking.webp"
+    ],
+    "story": "Wide sliding doors open the living room to timber decking, making the garden part of everyday life."
+  },
+  {
+    "slug": "ivanhoe-2",
+    "name": "Ivanhoe East Maximising Underutilised Spaces",
+    "location": "Ivanhoe East",
+    "category": "Renovation & extension",
+    "cover": "projects/ivanhoe-2/hero.webp",
+    "photos": [
+      "projects/ivanhoe-2/01-covered-outdoor-kitchen-with-stone.webp",
+      "projects/ivanhoe-2/02-outdoor-fireplace-and-kitchen.webp"
+    ],
+    "story": "An underused lower level finds a new purpose, with living and entertaining space below the original home."
+  },
+  {
+    "slug": "ivanhoe-3",
+    "name": "Ivanhoe Second Storey Extension",
+    "location": "Ivanhoe",
+    "category": "Renovation & extension",
+    "cover": "projects/ivanhoe-3/hero.webp",
+    "photos": [
+      "projects/ivanhoe-3/01-weatherboard-second-storey-extension-tied.webp",
+      "projects/ivanhoe-3/02-covered-rear-patio-with-stone.webp",
+      "projects/ivanhoe-3/03-open-plan-kitchen-and-living.webp",
+      "projects/ivanhoe-3/04-kitchen-and-family-room.webp",
+      "projects/ivanhoe-3/05-timber-stair-rail-and-white.webp",
+      "projects/ivanhoe-3/06-upstairs-landing-with-built-in-desk.webp",
+      "projects/ivanhoe-3/07-home-office-with-a-built.webp"
+    ],
+    "story": "A second storey adds bedrooms, a home office and a place to gather."
+  },
+  {
+    "slug": "macleod-1",
+    "name": "Macleod Eco and Contemporary Living",
+    "location": "Macleod",
+    "category": "Renovation & extension",
+    "cover": "projects/macleod-1/hero.webp",
+    "photos": [
+      "projects/macleod-1/01-hallway-with-wall-lights.webp",
+      "projects/macleod-1/02-built-in-timber-joinery-with-lit.webp",
+      "projects/macleod-1/03-kitchen-island-with-a-white.webp",
+      "projects/macleod-1/04-living-area-with-globe-pendant.webp",
+      "projects/macleod-1/05-bathroom-with-a-freestanding-bath.webp",
+      "projects/macleod-1/06-green-vertical-cladding.webp"
+    ],
+    "story": "One connected family living space anchors this whole-home renovation and extension."
+  },
+  {
+    "slug": "montmorency-1",
+    "name": "Montmorency Modern Architectural Home",
+    "location": "Montmorency, VIC",
+    "category": "New Home Build",
+    "cover": "projects/montmorency-1/hero.webp",
+    "photos": [
+      "projects/montmorency-1/01-kitchen-with-black-cabinetry.webp",
+      "projects/montmorency-1/02-staircase-with-built-in-office-shelving.webp",
+      "projects/montmorency-1/03-black-kitchen-cabinetry.webp",
+      "projects/montmorency-1/04-bathroom-with-a-timber-vanity.webp",
+      "projects/montmorency-1/05-recycled-brick-and-black-metal.webp"
+    ],
+    "story": "Recycled brick, dark cladding and a timber alfresco give this architectural new home a varied material palette."
+  },
+  {
+    "slug": "pascoe-vale-1",
+    "name": "Pascoe Vale Modern Renovation and Deck Extension",
+    "location": "Pascoe Vale",
+    "category": "Renovation & extension",
+    "cover": "projects/pascoe-vale-1/hero.webp",
+    "photos": [
+      "projects/pascoe-vale-1/01-covered-timber-deck-along.webp",
+      "projects/pascoe-vale-1/02-black-vanity-with-a-white.webp",
+      "projects/pascoe-vale-1/03-bathroom-with-a-black-framed-shower.webp",
+      "projects/pascoe-vale-1/04-freestanding-bath-beside-a-black-framed.webp",
+      "projects/pascoe-vale-1/05-white-bath-with-black-tapware.webp"
+    ],
+    "story": "A whole-home renovation continues out to a sheltered timber deck."
+  },
+  {
+    "slug": "preston-1",
+    "name": "Preston Colorbond Extension for Low Maintenance Living",
+    "location": "Preston",
+    "category": "Renovation & extension",
+    "cover": "projects/preston-1/hero.webp",
+    "photos": [
+      "projects/preston-1/01-rear-colorbond-extension-with-timber-framed.webp",
+      "projects/preston-1/02-colorbond-cladding-and-roofline.webp",
+      "projects/preston-1/03-kitchen-with-green-cabinetry.webp",
+      "projects/preston-1/04-laundry-with-a-timber-benchtop.webp",
+      "projects/preston-1/05-timber-staircase-beside-timber-lined-walls.webp",
+      "projects/preston-1/06-bathroom-with-green-tiles.webp",
+      "projects/preston-1/07-bath-with-timber-look-and-green.webp",
+      "projects/preston-1/08-frameless-glass-shower.webp",
+      "projects/preston-1/09-timber-staircase-with-a-handrail.webp"
+    ],
+    "story": "Deep green kitchen cabinetry sets the tone inside a rear extension clad in low-maintenance steel."
+  },
+  {
+    "slug": "princes-hill-1",
+    "name": "Princes Hill Heritage Home Renovation with Garage Conversion",
+    "location": "Princes Hill",
+    "category": "Renovation & New Build",
+    "cover": "projects/princes-hill-1/hero.webp",
+    "photos": [
+      "projects/princes-hill-1/01-new-red-brick-garage.webp",
+      "projects/princes-hill-1/02-laneway-view-of-the-brick.webp",
+      "projects/princes-hill-1/03-garage-interior-with-a-glass.webp",
+      "projects/princes-hill-1/04-studio-room-with-grey-cabinetry.webp",
+      "projects/princes-hill-1/05-timber-staircase-rising-between-white.webp",
+      "projects/princes-hill-1/06-hallway-lit-by-a-patterned.webp",
+      "projects/princes-hill-1/07-living-area-with-sliding-doors.webp",
+      "projects/princes-hill-1/08-arched-hallways-and-a-timber.webp",
+      "projects/princes-hill-1/09-green-kitchen-joinery.webp",
+      "projects/princes-hill-1/10-kitchen-with-a-stone-island.webp",
+      "projects/princes-hill-1/11-l-shaped-kitchen-with-sage-green.webp",
+      "projects/princes-hill-1/12-attic-bedroom-with-built-in-white.webp",
+      "projects/princes-hill-1/13-black-spiral-staircase-below-leadlight.webp",
+      "projects/princes-hill-1/14-built-in-white-shelving-and-cabinetry.webp",
+      "projects/princes-hill-1/15-arched-room-with-a-timber.webp"
+    ],
+    "story": "A red-brick garage and a sculptural spiral staircase form part of a new chapter for this heritage property."
+  },
+  {
+    "slug": "strathmore-1",
+    "name": "Strathmore Garage Studio Conversion",
+    "location": "Strathmore",
+    "category": "Renovation & New Build",
+    "cover": "projects/strathmore-1/hero.webp",
+    "photos": [
+      "projects/strathmore-1/01-brick-garage-with-black-framed-glazing.webp",
+      "projects/strathmore-1/02-studio-office-with-a-desk.webp",
+      "projects/strathmore-1/03-shower-with-grey-stone-tiles.webp",
+      "projects/strathmore-1/04-concrete-basin-on-a-timber.webp",
+      "projects/strathmore-1/05-compact-bathroom-with-a-timber.webp",
+      "projects/strathmore-1/06-loft-with-a-mesh-balustrade.webp",
+      "projects/strathmore-1/07-mezzanine-with-a-timber.webp"
+    ],
+    "story": "An existing garage becomes a compact studio, with a mezzanine tucked under the roof."
+  },
+  {
+    "slug": "travancore-1",
+    "name": "Travancore Entertainment Living",
+    "location": "Travancore",
+    "category": "Renovation & extension",
+    "cover": "projects/travancore-1/hero.webp",
+    "photos": [
+      "projects/travancore-1/01-vaulted-ceiling-with-raking-clerestory.webp",
+      "projects/travancore-1/02-rear-extension-with-glass-sliding.webp",
+      "projects/travancore-1/03-extension-tied-into-the-original.webp",
+      "projects/travancore-1/04-recycled-brick-front-fence.webp",
+      "projects/travancore-1/05-double-height-entry-with-a-wall.webp",
+      "projects/travancore-1/06-large-white-sliding-door.webp",
+      "projects/travancore-1/07-high-ceiling-with-a-ring.webp"
+    ],
+    "story": "A new living space opens to an alfresco deck, with a storage mezzanine and garage built into the extension."
+  }
+]

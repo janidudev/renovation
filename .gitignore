@@ -1,0 +1,11 @@
+.next/
+node_modules/
+.env*
+!.env.example
+*.sqlite*
+*.tsbuildinfo
+next-env.d.ts
+.audit-local/
+
+.vercel
+.env*
